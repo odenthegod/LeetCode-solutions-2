@@ -690,4 +690,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/odenthegod/LeetCode-solutions-2/tree/master/0881-boats-to-save-people) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/odenthegod/LeetCode-solutions-2/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
